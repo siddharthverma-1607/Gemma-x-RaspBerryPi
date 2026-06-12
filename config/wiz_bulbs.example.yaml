@@ -1,0 +1,10 @@
+rooms:
+  bedroom:
+    aliases:
+      - bedroom
+      - bedroom light
+      - bedroom bulb
+      - bedroom room
+    bulbs:
+      - name: bedroom-main
+        ip: 192.168.1.50
