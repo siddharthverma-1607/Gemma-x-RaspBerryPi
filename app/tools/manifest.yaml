@@ -1,0 +1,35 @@
+tools:
+  - name: google_sheets_interview_tracker
+    description: Read, append, and update interview pipeline rows in Google Sheets.
+    module: app.tools.google_sheets_tool
+    class: GoogleSheetsInterviewTool
+    enabled: true
+    input_schema:
+      company: string
+      role: string
+      status: string
+      current_round: string
+      last_round_status: string
+      next_round: string
+      next_round_date: string
+      hr_contact: string
+      notes: string
+      source_text: string
+
+  - name: mock_sheets_interview_tracker
+    description: In-memory/mock sheet updater for local testing.
+    module: app.tools.mock_sheets_tool
+    class: MockSheetsInterviewTool
+    enabled: true
+
+  - name: appscript_sheets_interview_tracker
+    description: Update interview tracker rows through a Google Apps Script Web App.
+    module: app.tools.appscript_sheets_tool
+    class: AppsScriptSheetsInterviewTool
+    enabled: true
+
+  - name: wiz_light_controller
+    description: Control Philips WiZ bulbs locally over Wi-Fi.
+    module: app.tools.wiz_light_tool
+    class: WizLightTool
+    enabled: true
